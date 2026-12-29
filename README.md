@@ -2,7 +2,7 @@
 
 [![Directory](https://img.shields.io/badge/Live%20Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top) [![Interactive Tools](https://img.shields.io/badge/Interactive%20Tools-Explore-1e293b)](https://www.freeclaudeskills.top/tools) [![Submit](https://img.shields.io/badge/Submit-Open%20Entry-15803d)](https://www.freeclaudeskills.top/submit)
 
-> Claude Code Skills, Hooks, MCP Servers & CLAUDE.md Templates — curated community mirror & submission hub for [freeclaudeskills.top](https://www.freeclaudeskills.top) (**840+** live entries).
+> Claude Code Skills, Hooks, MCP Servers & CLAUDE.md Templates — curated community mirror & submission hub for [freeclaudeskills.top](https://www.freeclaudeskills.top) (**848+** live entries).
 
 ## How to Submit
 
@@ -15,6 +15,7 @@ We accept community submissions via **any** of these three channels:
 
 Each original compositional kit is maintained in its own dedicated MIT-licensed repository:
 
+- **[c1a1o1/superpowers-caveman-plus](https://github.com/c1a1o1/superpowers-caveman-plus)** — Independent companion pack fusing Superpowers TDD, Karpathy surgical diffs & Caveman terse output + Python diff/token guard CLI. ([guide](https://www.freeclaudeskills.top/tool/superpowers-caveman-plus))
 - **[c1a1o1/claude-code-ship-guard](https://github.com/c1a1o1/claude-code-ship-guard)** — Lean `CLAUDE.md`, `PostToolUse` secret-scan hook, `Stop` verification gate, and 3 `SKILL.md` workflows.
 - **[c1a1o1/claude-mcp-ops-blueprint](https://github.com/c1a1o1/claude-mcp-ops-blueprint)** — Valid comment-free `.mcp.json`, `PreToolUse` read-only SQL guard, 3 read-only subagents, and ops triage skill.
 - **[c1a1o1/claude-design-md-starter](https://github.com/c1a1o1/claude-design-md-starter)** — 3 anti-AI-slop `DESIGN.md` design systems, UI audit skill, and Python slop linter CLI.
@@ -24,6 +25,7 @@ Each original compositional kit is maintained in its own dedicated MIT-licensed 
 
 ### CLAUDE.md & Rules
 
+- [Superpowers + Caveman Plus](https://github.com/c1a1o1/superpowers-caveman-plus) — Stops multi-file edit drift and bloated replies with lean TDD rules and a diff/token guard CLI. ([guide](https://www.freeclaudeskills.top/tool/superpowers-caveman-plus))
 - [Ponytail (Senior Minimalism Skill)](https://github.com/DietrichGebert/ponytail) — Cuts over-engineered boilerplate, dead wrappers, and speculative code paths during feature work. ([guide](https://www.freeclaudeskills.top/tool/dietrichgebert-ponytail))
 - [Karpathy Coding Guidelines Skill](https://github.com/multica-ai/andrej-karpathy-skills) — Reduces over-engineering, unrequested abstractions, and silent failures in agent-written code. ([guide](https://www.freeclaudeskills.top/tool/andrej-karpathy-claude-skills))
 - [Caveman (Terse Output Skill)](https://github.com/JuliusBrussee/caveman) — Cuts output token spend and makes terminal coding sessions significantly faster to scan. ([guide](https://www.freeclaudeskills.top/tool/caveman-concise-skill))
