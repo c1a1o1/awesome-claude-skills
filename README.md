@@ -1,5 +1,7 @@
 # Awesome Claude Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![Directory](https://img.shields.io/badge/Live%20Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top) [![Interactive Tools](https://img.shields.io/badge/Interactive%20Tools-Explore-1e293b)](https://www.freeclaudeskills.top/tools) [![Submit](https://img.shields.io/badge/Submit-Open%20Entry-15803d)](https://www.freeclaudeskills.top/submit)
+
 > Claude Code Skills, Hooks, MCP Servers & CLAUDE.md Templates — curated community mirror & submission hub for [freeclaudeskills.top](https://www.freeclaudeskills.top) (**840+** live entries).
 
 ## How to Submit
@@ -83,6 +85,14 @@ Each original compositional kit is maintained in its own dedicated MIT-licensed 
 - [Matt Pocock Skills (Grill Me & Handoff)](https://github.com/mattpocock/skills) — Surfaces design gaps early and preserves context across multi-session Claude Code tasks. ([guide](https://www.freeclaudeskills.top/tool/mattpocock-claude-skills))
 - [Plan Interview SKILL.md](https://github.com/c1a1o1/claude-code-ship-guard/tree/main/skills/plan-interview) — Stops wasted rework caused by ambiguous requirements and silent assumptions before implementation starts. ([guide](https://www.freeclaudeskills.top/tool/claude-code-plan-interview-skill))
 - [Task Master AI](https://github.com/eyaltoledano/claude-task-master) — Stops coding agents from losing track of multi-phase specs by splitting PRDs into tracked subtasks. ([guide](https://www.freeclaudeskills.top/tool/claude-task-master))
+
+## Official Companion Site & Tools
+
+- **Live Directory**: [Free Claude Skills (freeclaudeskills.top)](https://www.freeclaudeskills.top)
+- **Interactive Tools**: [https://www.freeclaudeskills.top/tools](https://www.freeclaudeskills.top/tools)
+- **Setup Guides**: [https://www.freeclaudeskills.top/guides](https://www.freeclaudeskills.top/guides)
+- **Submit via Web**: [https://www.freeclaudeskills.top/submit](https://www.freeclaudeskills.top/submit)
+- **Custom Engineering**: [Need custom workflows or integrations?](https://www.freeclaudeskills.top/custom-dev)
 
 ## License
 
