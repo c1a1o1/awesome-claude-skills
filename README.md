@@ -2,7 +2,7 @@
 
 [![Directory](https://img.shields.io/badge/Live%20Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top) [![Interactive Tools](https://img.shields.io/badge/Interactive%20Tools-Explore-1e293b)](https://www.freeclaudeskills.top/tools) [![Submit](https://img.shields.io/badge/Submit-Open%20Entry-15803d)](https://www.freeclaudeskills.top/submit)
 
-> Claude Code Skills, Hooks, MCP Servers & CLAUDE.md Templates — curated community mirror & submission hub for [freeclaudeskills.top](https://www.freeclaudeskills.top) (**848+** live entries).
+> Claude Code Skills, Hooks, MCP Servers & CLAUDE.md Templates — curated community mirror & submission hub for [freeclaudeskills.top](https://www.freeclaudeskills.top) (**850+** live entries).
 
 ## How to Submit
 
@@ -16,6 +16,7 @@ We accept community submissions via **any** of these three channels:
 Each original compositional kit is maintained in its own dedicated MIT-licensed repository:
 
 - **[c1a1o1/superpowers-caveman-plus](https://github.com/c1a1o1/superpowers-caveman-plus)** — Independent companion pack fusing Superpowers TDD, Karpathy surgical diffs & Caveman terse output + Python diff/token guard CLI. ([guide](https://www.freeclaudeskills.top/tool/superpowers-caveman-plus))
+- **[c1a1o1/superpowers-design-md-plus](https://github.com/c1a1o1/superpowers-design-md-plus)** — Independent companion pack fusing `DESIGN.md` tokens, anti-slop HTML/CSS audits & plan-first UI rules + zero-dep Python slop scanner CLI. ([guide](https://www.freeclaudeskills.top/tool/superpowers-design-md-plus))
 - **[c1a1o1/claude-code-ship-guard](https://github.com/c1a1o1/claude-code-ship-guard)** — Lean `CLAUDE.md`, `PostToolUse` secret-scan hook, `Stop` verification gate, and 3 `SKILL.md` workflows.
 - **[c1a1o1/claude-mcp-ops-blueprint](https://github.com/c1a1o1/claude-mcp-ops-blueprint)** — Valid comment-free `.mcp.json`, `PreToolUse` read-only SQL guard, 3 read-only subagents, and ops triage skill.
 - **[c1a1o1/claude-design-md-starter](https://github.com/c1a1o1/claude-design-md-starter)** — 3 anti-AI-slop `DESIGN.md` design systems, UI audit skill, and Python slop linter CLI.
@@ -51,6 +52,7 @@ Each original compositional kit is maintained in its own dedicated MIT-licensed 
 
 ### Design & Frontend
 
+- [Superpowers + DESIGN.md Unslop Plus](https://github.com/c1a1o1/superpowers-design-md-plus) — Prevents generic AI-slop gradients and inline-style clutter by enforcing `DESIGN.md` tokens with a deterministic HTML/CSS audit CLI. ([guide](https://www.freeclaudeskills.top/tool/superpowers-design-md-plus))
 - [Unslop (Vibecoded UI Polisher)](https://github.com/heydamir/unslop) — Upgrades functional AI-generated prototypes into ship-ready user interfaces without manual CSS overhauls. ([guide](https://www.freeclaudeskills.top/tool/heydamir-unslop-ui-skill))
 - [Hallmark (Anti-AI-Slop Design Skill)](https://github.com/Nutlope/hallmark) — Eliminates repetitive purple-gradient AI-looking landing pages and dashboard layouts. ([guide](https://www.freeclaudeskills.top/tool/nutlope-hallmark-anti-slop))
 - [awesome-design-md (DESIGN.md Systems)](https://github.com/VoltAgent/awesome-design-md) — Prevents inconsistent colors, spacing, and typography when generating frontend interfaces with Claude Code. ([guide](https://www.freeclaudeskills.top/tool/voltagent-awesome-design-md))
